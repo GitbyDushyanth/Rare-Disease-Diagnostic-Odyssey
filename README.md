@@ -40,7 +40,7 @@ Optional:
 ### 1. Clone Project
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/GitbyDushyanth/Rare-Disease-Diagnostic-Odyssey
 cd Rare-Disease-Diagnostic-Odyssey
 ```
 
